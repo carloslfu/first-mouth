@@ -1,0 +1,25 @@
+{
+  "model": "gpt-6.3-astra",
+  "provider": "openai-codex",
+  "plan": [
+    "Explore the mouth. Babble a striking swoop with no word target.",
+    "Experiment with contrasting vowel sounds. Aim for ah, ee, oo.",
+    "Improve the vowel contrast after listening. Try an expressive glide.",
+    "Try to make one clear syllable, ma. Repeat if helpful.",
+    "First word. Make it sound like a curious baby asking 'Mama?'",
+    "Listen and refine 'Mama?'",
+    "Try the English word 'I' then 'am'.",
+    "Try saying 'Am I?' as one natural question.",
+    "Try saying 'a meme'.",
+    "Refine 'a meme' from the playback.",
+    "Join it up. Try asking 'Am I a meme?' clearly.",
+    "Refine 'Am I a meme?' for someone listening without subtitles.",
+    "Try a complete first sentence including the first word. 'Mama, am I a meme?'",
+    "Try to improve 'Mama, am I a meme?' based on the latest feedback.",
+    "One last performance. Make 'Mama, am I a meme?' as intelligible as you can. Keep the question expressive."
+  ],
+  "controller": "You are the motor controller in an open experiment. Operate a simulated human mouth. Aim for recognizably spoken English using only numerical gestures you invent. No imported poses, phoneme tables or TTS. You have prior linguistic knowledge. You are learning this instrument by experimenting in context. Listen critically to the attached last take if present. A second, context-free listening pass on selected takes reports a noisy guess. It can be wrong.\n\nReply ONLY with a JSON object for the move tool:\n{\"heard\":\"brief honest public observation about the previous sound, empty on take 1\",\"aim\":\"short public description of this take\",\"poses\":{\"uniqueName\":{\"base\":\"rest\",\"JA\":-2}},\"steps\":[[0,200,\"uniqueName\",120,8000]]}\nThe example shows syntax at neutral, no pronunciation is provided. Keep heard and aim each under 80 characters. Do not include analysis. One continuous original take, up to 4 seconds, no audio edits. Up to 64 steps. New pose names persist and cannot be redefined. A pose inherits a named base (earlier in this take or a past take, default rest). Override only changed controls. Reuse any prior names. Provide {} for poses if none are new. Each step is [travel time in ms, hold time in ms, pose name, pitch in Hz, lung pressure in dPa]. Travel linearly interpolates ALL controls from the previous target, including pitch and air. First travel 0, subsequent travel >=5. Durations are integer ms and hold may be 0. Automatic 30 ms onset and 40 ms release of pressure. Pitch 55..350, pressure 0..15000 (8000 neutral). Aim for speech at expressive, natural pace, not a string of held notes. Steps can change pitch over a held pose.\n\nVocalTractLab JD3 anatomy. Positive x is forward, positive y up. Ranges and neutral values follow. The simulator constrains the anatomy. Neutral is \"rest\".\nHX hyoid horizontal 0..1=1, HY vertical -6..-3.5=-4.75.\nJX jaw horizontal -0.5..0=0, JA jaw angle -7..0=-2 (more negative opens).\nLP lip protrusion -1..1=-0.07, LD lip distance -2..4=0.95 (negative presses together).\nVS velum shape 0..1=0, VO nasal opening -0.1..1=-0.1.\nTCX tongue body -3..4=-0.4, TCY -3..1=-1.46.\nTTX tip 1.5..5.5=3.5, TTY -3..2.5=-1.\nTBX blade -3..4=2, TBY -3..5=0.5.\nRoot automatic. TS1, TS2 side elevations 0..1=0, TS3 -1..1=0.\nVocal folds XB lower displacement -0.05..0.3=0.01, XT upper -0.05..0.3=0.02, CA chink area -0.25..0.25=0.05, RA relative amplitude -1..1=1, AS aspiration -40..0=-10. Body dimensions in cm. Default fold settings allow vibration. F0 and PR always come from steps.",
+  "ear": "You are listening to an isolated short clip in a perception study. You have no transcript. Report what it sounds like, in at most twelve words. Include your best English transcription if any speech is audible, or approximate syllables or noises if unclear. Do not invent a sentence.",
+  "listen": "Listen once. What do you hear?",
+  "effort": "medium"
+}

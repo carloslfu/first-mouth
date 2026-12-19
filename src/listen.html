@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta
+    http-equiv="Content-Security-Policy"
+    content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; media-src data:; font-src data:"
+  />
+  <title>What did you hear? • First Mouth</title>
+  <style>
+    @font-face {
+      font-family: Space;
+      src: url(data:font/woff2;base64,@@LETTERING@@);
+    }
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      color: #17162b;
+      background: #fff9ec;
+      font:
+        18px/1.45 system-ui,
+        sans-serif;
+    }
+    main {
+      max-width: 48rem;
+      margin: clamp(1.6rem, 7vh, 5rem) auto;
+      padding: 0 5% 2rem;
+      box-sizing: content-box;
+    }
+    h1,
+    h2,
+    button,
+    strong {
+      font-family: Space, system-ui, sans-serif;
+      font-weight: 700;
+    }
+    h1 {
+      font-size: clamp(2.2rem, 7vw, 4rem);
+      line-height: 1.05;
+      letter-spacing: -0.04em;
+      margin: 1.3rem 0 0.75rem;
+    }
+    h2 {
+      font-size: clamp(1.5rem, 5vw, 2.15rem);
+      line-height: 1.1;
+      margin: 0.7rem 0;
+    }
+    small {
+      font:
+        bold 15px/1.5 ui-monospace,
+        monospace;
+      letter-spacing: 0.03em;
+      color: #3645bd;
+    }
+    p {
+      margin: 0.65rem 0 1.7rem;
+    }
+    article {
+      border-top: 2px solid;
+      padding: 1.3rem 0;
+    }
+    .row {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      flex-wrap: wrap;
+      margin-bottom: 0.8rem;
+    }
+    audio {
+      display: block;
+      flex: 1;
+      min-width: 150px;
+      height: 48px;
+    }
+    strong {
+      font-size: 21px;
+    }
+    input {
+      width: 100%;
+      padding: 0.85rem 0.9rem;
+      border: 1.6px solid #6f6d87;
+      background: white;
+      color: inherit;
+      font: inherit;
+      border-radius: 0.3rem;
+    }
+    button {
+      font-size: 1.18rem;
+      border: none;
+      background: #3645bd;
+      color: #fff9ec;
+      border-radius: 0.35rem;
+      padding: 0.85rem 1.3rem;
+      cursor: pointer;
+    }
+    button:disabled {
+      background: #dfddeb;
+      color: #525265;
+      cursor: auto;
+    }
+    :focus-visible {
+      outline: 4px solid #ec614c;
+      outline-offset: 3px;
+    }
+    footer {
+      font-size: 0.9rem;
+      color: #514f66;
+      margin-top: 1.4rem;
+    }
+    .result {
+      color: #3645bd;
+      font-weight: 600;
+    }
+    #answer {
+      margin-top: 1.2rem;
+      border-left: 6px solid #ff5048;
+      padding-left: 1.25rem;
+    }
+  </style>
+  <main>
+    <small>FIRST MOUTH &nbsp; / &nbsp; LISTENING TEST</small>
+    <h1>What did you hear?</h1>
+    <p>
+      Two attempts at the same sentence. Play each clip once. Write what you
+      hear, even if it’s just a sound. “Unclear” is a useful answer.
+    </p>
+    <form autocomplete="off">
+      <article>
+        <div class="row">
+          <strong>Clip A</strong><audio controls aria-label="Clip A"></audio>
+        </div>
+        <input
+          aria-label="What you heard in clip A"
+          placeholder="I heard…"
+          required
+        />
+        <div class="result"></div>
+      </article>
+      <article>
+        <div class="row">
+          <strong>Clip B</strong><audio controls aria-label="Clip B"></audio>
+        </div>
+        <input
+          aria-label="What you heard in clip B"
+          placeholder="I heard…"
+          required
+        />
+        <div class="result"></div>
+      </article>
+      <button disabled>Reveal the sentence</button>
+    </form>
+    <section id="answer" tabindex="-1" hidden>
+      <small>TARGET SENTENCE</small>
+      <h2>“Mama, am I a meme?”</h2>
+      <p>
+        GPT-6.3 Astra moved a simulated vocal tract in both clips. One attempt
+        was made on the first try. The other came after 14 practice takes with
+        audio feedback. This single comparison can’t tell us how much practice
+        helps.
+      </p>
+    </section>
+    <footer>
+      Order is randomized. Your answers stay in this tab and disappear on
+      reload. No uploads, tracking or microphone access.
+    </footer>
+  </main>
+  <script>
+    const audio = [...document.querySelectorAll("audio")];
+    const inputs = [...document.querySelectorAll("input")];
+    const button = document.querySelector("button");
+    const clips = [
+      ["@@AUDIO1@@", "Take 15 with practice"],
+      ["@@AUDIO2@@", "Fresh attempt without practice"],
+    ];
+    if (Math.random() < 0.5) clips.reverse();
+    const played = new Set();
+    function ready() {
+      button.disabled =
+        played.size !== 2 || !inputs.every((x) => x.value.trim());
+    }
+    audio.forEach((el, i) => {
+      el.src = "data:audio/wav;base64," + clips[i][0];
+      el.onplay = () => audio[1 - i].pause();
+      el.onended = () => {
+        played.add(i);
+        ready();
+      };
+      inputs[i].oninput = ready;
+    });
+    document.querySelector("form").onsubmit = (e) => {
+      e.preventDefault();
+      if (button.disabled) return;
+      inputs.forEach((el, i) => {
+        el.readOnly = true;
+        el.nextElementSibling.textContent = clips[i][1];
+      });
+      button.hidden = true;
+      const result = document.querySelector("#answer");
+      result.hidden = false;
+      result.focus();
+    };
+  </script>
+</html>

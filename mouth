@@ -1,0 +1,38 @@
+#!/bin/bash
+set -euo pipefail
+cd "$(dirname "$0")"
+vtl=df30392f18dc5e175b577c3ba734caaa65a3927f
+setup() {
+  for program in node npm git uv c++ ffmpeg; do
+    command -v "$program" >/dev/null || { echo "Missing $program. See README.md." >&2; exit 1; }
+  done
+  mkdir -p .local
+  npm ci --ignore-scripts --no-audit --no-fund
+  uv sync --frozen --python 3.12
+  if ! test -d .local/vtl/.git; then
+    git clone --no-checkout https://github.com/TUD-STKS/VocalTractLabBackend-dev.git .local/vtl
+    git -C .local/vtl checkout --detach "$vtl"
+  fi
+  if [[ "$(git -C .local/vtl rev-parse HEAD)" != "$vtl" ]] || [[ -n "$(git -C .local/vtl status --porcelain --untracked-files=all)" ]]; then
+    echo "Unexpected .local/vtl checkout. Move it aside and run setup again." >&2
+    exit 1
+  fi
+  .venv/bin/cmake -S . -B .local/build -DCMAKE_BUILD_TYPE=Release
+  .venv/bin/cmake --build .local/build --parallel 4
+  touch .local/ready
+}
+cmd="${1:-help}"
+if (($#)); then shift; fi
+case "$cmd" in
+  setup) setup; exit ;;
+  run|replay|verify|film|test|listen|review|compare) [[ -f .local/ready ]] || setup ;;
+  *) echo 'Usage: ./mouth {setup|run [name]|replay|verify|film|listen|review|compare|test}'; exit 2 ;;
+esac
+export PYTHONPATH="$PWD/src"
+case "$cmd" in
+  run) exec node src/session.mjs "$@" ;;
+  replay|verify|listen|review) exec .venv/bin/python src/replay.py "$cmd" "$@" ;;
+  compare) exec .venv/bin/python src/compare.py ;;
+  film) exec .venv/bin/python src/film.py "$@" ;;
+  test) exec .venv/bin/python -m unittest discover -s tests -v ;;
+esac

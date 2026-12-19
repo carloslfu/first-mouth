@@ -1,0 +1,10 @@
+.local/
+.venv/
+node_modules/
+__pycache__/
+.DS_Store
+*.pyc
+.env*
+runs/
+output/
+.pi*/

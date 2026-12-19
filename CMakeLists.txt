@@ -1,0 +1,8 @@
+cmake_minimum_required(VERSION 3.15)
+project(FirstMouth LANGUAGES CXX)
+set(CMAKE_CXX_STANDARD 17)
+set(VTL "${CMAKE_CURRENT_SOURCE_DIR}/.local/vtl")
+file(GLOB backend CONFIGURE_DEPENDS "${VTL}/src/VocalTractLabBackend/*.cpp")
+add_library(mouth SHARED ${backend} "${VTL}/src/VocalTractLabApi/VocalTractLabApi.cpp")
+target_include_directories(mouth PRIVATE "${VTL}/include" "${VTL}/include/VocalTractLabApi")
+target_compile_definitions(mouth PRIVATE _USE_MATH_DEFINES)

@@ -1,0 +1,225 @@
+{
+  "id": "10",
+  "goal": "Refine 'a meme' from the playback.",
+  "request": "{\"takeNumber\":10,\"previous\":[{\"goal\":\"Explore the mouth. Babble a striking swoop with no word target.\",\"take\":{\"heard\":\"\",\"aim\":\"A low humming start, spring open, swoop high and tumble into a rounded murmur.\",\"poses\":{\"hum\":{\"JA\":-2.8,\"LD\":-1.2,\"LP\":0.2,\"VO\":0.65,\"TCX\":-0.8,\"TCY\":-1.6},\"bunch\":{\"base\":\"hum\",\"VO\":-0.1,\"LD\":-1.5,\"JA\":-3.5},\"wide\":{\"JA\":-5.8,\"LD\":2.2,\"LP\":-0.3,\"TCX\":-1.25,\"TCY\":-2.25,\"TTX\":3.2,\"TTY\":-1.8,\"TBY\":-0.6},\"bright\":{\"JA\":-2.5,\"LD\":1.3,\"LP\":-0.65,\"TCX\":1.4,\"TCY\":-0.1,\"TTX\":4.2,\"TTY\":-0.8,\"TBX\":2.8,\"TBY\":1.25,\"TS1\":0.45,\"TS2\":0.4},\"curl\":{\"JA\":-2.2,\"LD\":0.42,\"LP\":0.88,\"TCX\":-1.55,\"TCY\":0.1,\"TTX\":3,\"TTY\":-1.3,\"TBX\":1.1,\"TBY\":0.2,\"HY\":-5.25},\"round\":{\"base\":\"curl\",\"JA\":-4.3,\"LD\":1.15,\"LP\":0.63,\"TCY\":-1.55,\"TCX\":-1.8,\"TBY\":-0.5},\"murmur\":{\"base\":\"hum\",\"LP\":0.55,\"TCX\":-1.4,\"TCY\":-0.65,\"HY\":-5.1}},\"steps\":[[0,65,\"hum\",104,6200],[95,15,\"hum\",123,7800],[35,28,\"bunch\",128,8200],[38,22,\"wide\",144,9200],[110,0,\"wide\",195,9600],[135,35,\"bright\",249,8700],[75,0,\"bright\",228,8000],[120,20,\"curl\",165,7600],[85,0,\"round\",132,8300],[95,20,\"wide\",116,7800],[90,0,\"round\",129,7000],[75,55,\"murmur\",109,6300],[100,15,\"murmur\",89,3700]]},\"listener\":\"“Mm,” a pop, “hey,” a squeaky twang, then “mm.”\"},{\"goal\":\"Experiment with contrasting vowel sounds. Aim for ah, ee, oo.\",\"take\":{\"heard\":\"A hum and pop, a bright rising hey, then a thin squeak and low hum.\",\"aim\":\"Three clear vowels: open ah, forward ee, then softly rounded oo.\",\"poses\":{\"ah2\":{\"JA\":-6.2,\"LD\":2.5,\"LP\":-0.35,\"TCX\":-1.05,\"TCY\":-2.4,\"TTX\":3.4,\"TTY\":-2,\"TBX\":1.6,\"TBY\":-0.85,\"HY\":-4.95},\"ee2\":{\"JA\":-2.8,\"LD\":1.55,\"LP\":-0.7,\"TCX\":1.05,\"TCY\":-0.32,\"TTX\":4.1,\"TTY\":-1.25,\"TBX\":2.65,\"TBY\":0.88,\"TS1\":0.3,\"TS2\":0.32},\"oo2\":{\"JA\":-3.1,\"LD\":0.82,\"LP\":0.85,\"TCX\":-1.25,\"TCY\":-0.45,\"TTX\":3.1,\"TTY\":-1.55,\"TBX\":1.3,\"TBY\":-0.25,\"HY\":-5.25},\"air2\":{\"JA\":-3.7,\"LD\":1.5,\"XB\":0.14,\"XT\":0.18,\"CA\":0.16}},\"steps\":[[0,35,\"ah2\",112,5900],[90,80,\"ah2\",130,8100],[150,30,\"ah2\",119,7300],[65,15,\"air2\",113,1800],[65,25,\"ee2\",128,6600],[85,75,\"ee2\",143,7800],[150,25,\"ee2\",128,7100],[65,15,\"air2\",117,1600],[75,30,\"oo2\",121,6700],[90,85,\"oo2\",132,8100],[160,40,\"oo2\",109,6800],[80,0,\"oo2\",101,3800]]},\"listener\":\"A muffled voice saying something like “puh-gee-kup.”\"},{\"goal\":\"Improve the vowel contrast after listening. Try an expressive glide.\",\"take\":{\"heard\":\"Short muffled uh, buzzy ee, then a very faint rounded sound with little pops.\",\"aim\":\"One flowing ah-ee-oo glide, opening wider and keeping the voice alive.\",\"poses\":{\"ah3\":{\"JA\":-6.7,\"LD\":3.4,\"LP\":-0.5,\"TCX\":-0.25,\"TCY\":-2.1,\"TTX\":3.7,\"TTY\":-2.1,\"TBX\":2,\"TBY\":-0.65,\"HY\":-4.65},\"eh3\":{\"JA\":-4.5,\"LD\":2.6,\"LP\":-0.6,\"TCX\":0.65,\"TCY\":-1.15,\"TTX\":3.9,\"TTY\":-1.6,\"TBX\":2.45,\"TBY\":0.1},\"ee3\":{\"JA\":-3.2,\"LD\":2,\"LP\":-0.75,\"TCX\":1.25,\"TCY\":-0.55,\"TTX\":4,\"TTY\":-1.45,\"TBX\":2.55,\"TBY\":0.65,\"TS1\":0.25,\"TS2\":0.25},\"eu3\":{\"JA\":-3.5,\"LD\":1.5,\"LP\":0.42,\"TCX\":0.35,\"TCY\":-0.7,\"TTX\":3.65,\"TTY\":-1.55,\"TBX\":2,\"TBY\":0.25},\"oo3\":{\"JA\":-3.6,\"LD\":1.15,\"LP\":0.95,\"TCX\":-0.65,\"TCY\":-0.85,\"TTX\":3.35,\"TTY\":-1.65,\"TBX\":1.65,\"TBY\":-0.15,\"HY\":-5.05}},\"steps\":[[0,40,\"ah3\",108,7200],[105,85,\"ah3\",134,9100],[125,0,\"ah3\",151,9200],[115,10,\"eh3\",167,8900],[115,45,\"ee3\",181,8500],[125,35,\"ee3\",163,8300],[110,0,\"eu3\",142,8500],[125,45,\"oo3\",128,9000],[135,65,\"oo3\",113,8500],[105,0,\"oo3\",102,6100]]},\"listener\":\"A drawn-out “I,” followed by a short “gl” sound.\"},{\"goal\":\"Try to make one clear syllable, ma. Repeat if helpful.\",\"take\":{\"heard\":\"A clear rising I, then the sound pinched off into a muffled gulp.\",\"aim\":\"Two distinct ma syllables, humming through closed lips then opening to ah.\",\"poses\":{\"m4\":{\"base\":\"ah3\",\"JA\":-3.6,\"LD\":-1.4,\"LP\":0.05,\"VO\":0.85,\"TCX\":-0.45,\"TCY\":-1.85,\"TTY\":-1.7},\"ma4\":{\"base\":\"ah3\",\"JA\":-6.4,\"LD\":3,\"LP\":-0.3,\"VO\":0.12},\"close4\":{\"base\":\"m4\",\"JA\":-4.2,\"LD\":-1,\"VO\":0.65}},\"steps\":[[0,65,\"m4\",110,7200],[80,20,\"m4\",125,8500],[48,15,\"ma4\",139,9000],[45,65,\"ah3\",148,9100],[125,20,\"ah3\",126,8100],[65,15,\"close4\",114,7600],[45,75,\"m4\",112,7800],[65,10,\"m4\",128,8500],[45,15,\"ma4\",143,9200],[45,80,\"ah3\",147,9000],[150,40,\"ah3\",111,7700],[85,0,\"ah3\",98,4500]]},\"listener\":\"“Ma, ma.”\"},{\"goal\":\"First word. Make it sound like a curious baby asking 'Mama?'\",\"take\":{\"heard\":\"Two quite clear ma sounds, evenly spaced with a falling finish.\",\"aim\":\"Mama? A quick first ma, a soft linking hum, then a curious upward leap.\",\"poses\":{\"m5\":{\"base\":\"m4\",\"VO\":0.92,\"LD\":-1.1},\"a5\":{\"base\":\"ah3\",\"JA\":-5.8,\"LD\":2.7,\"TCX\":-0.1,\"TCY\":-1.95}},\"steps\":[[0,42,\"m5\",166,6900],[65,10,\"m5\",184,8200],[42,10,\"ma4\",202,8900],[45,35,\"ah3\",210,9000],[85,0,\"a5\",178,7900],[52,15,\"close4\",155,7300],[38,42,\"m5\",151,7600],[55,0,\"m5\",170,8200],[44,12,\"ma4\",188,8900],[45,30,\"ah3\",205,9200],[85,0,\"ah3\",239,9400],[90,30,\"a5\",271,8900],[65,0,\"a5\",278,7400],[55,0,\"a5\",265,4700]]},\"listener\":\"“Ma, ma,” with the second syllable rising in pitch.\"},{\"goal\":\"Listen and refine 'Mama?'\",\"take\":{\"heard\":\"Clear Ma, ma? with a bright rise, but a little separated and squeaky.\",\"aim\":\"A more connected Mama? with a light first syllable and a sweet rising finish.\",\"poses\":{\"link6\":{\"base\":\"m5\",\"JA\":-4.1,\"LD\":-0.85,\"VO\":0.8},\"soft6\":{\"base\":\"a5\",\"JA\":-5.3,\"LD\":2.5,\"TCY\":-1.8}},\"steps\":[[0,35,\"m5\",168,6800],[55,5,\"m5\",179,7900],[40,8,\"ma4\",193,8600],[38,25,\"a5\",198,8700],[65,0,\"soft6\",171,7900],[48,12,\"link6\",154,7500],[35,35,\"m5\",151,7700],[40,0,\"m5\",163,8100],[42,8,\"ma4\",178,8800],[48,35,\"ah3\",190,9000],[80,0,\"ah3\",216,9100],[85,25,\"a5\",244,8600],[65,10,\"a5\",253,7400],[55,0,\"soft6\",247,4900]]},\"listener\":\"“Ma, ma.”\"},{\"goal\":\"Try the English word 'I' then 'am'.\",\"take\":{\"heard\":\"A distinct Mama with a gentle upward turn on the second vowel.\",\"aim\":\"I am. Glide from open ah toward ee, reopen to a front vowel and hum shut.\",\"poses\":{\"ae7\":{\"base\":\"ah3\",\"JA\":-5.9,\"LD\":3,\"LP\":-0.55,\"TCX\":0.55,\"TCY\":-1.65,\"TTX\":3.95,\"TTY\":-1.85,\"TBX\":2.4,\"TBY\":-0.25},\"i7\":{\"base\":\"ee3\",\"JA\":-3.5,\"TCX\":1.05,\"TCY\":-0.7,\"TBY\":0.5},\"am7\":{\"base\":\"ae7\",\"JA\":-4.8,\"LD\":1.8,\"VO\":0.38},\"m7\":{\"base\":\"m5\",\"TCX\":0.35,\"TCY\":-1.5,\"TBX\":2.25,\"TBY\":-0.15,\"LP\":-0.1}},\"steps\":[[0,35,\"ah3\",115,6800],[75,50,\"ah3\",132,8700],[85,0,\"ah3\",144,9000],[85,5,\"eh3\",153,8600],[85,35,\"i7\",147,8000],[60,0,\"i7\",130,6500],[55,0,\"eh3\",119,5700],[65,25,\"ae7\",126,8100],[75,60,\"ae7\",138,9000],[90,0,\"ae7\",124,8400],[55,0,\"am7\",116,7900],[45,40,\"m7\",111,7500],[90,25,\"m7\",101,6500],[75,0,\"m7\",94,3900]]},\"listener\":\"Sounds like “I gam.”\"},{\"goal\":\"Try saying 'Am I?' as one natural question.\",\"take\":{\"heard\":\"A clear I, then a little catch like a g before am.\",\"aim\":\"Am I? Link the short am through a humming m into a rising I glide.\",\"poses\":{\"glide8\":{\"base\":\"eh3\",\"JA\":-3.9,\"LD\":2.25,\"TCX\":0.9,\"TCY\":-0.9,\"TBX\":2.5,\"TBY\":0.32,\"TS1\":0.12,\"TS2\":0.12},\"mid8\":{\"base\":\"m7\",\"JA\":-4,\"LD\":-1,\"VO\":0.85,\"TCX\":0,\"TCY\":-1.8}},\"steps\":[[0,25,\"ae7\",122,6800],[65,35,\"ae7\",139,8500],[65,0,\"ae7\",134,8400],[45,0,\"am7\",122,7900],[40,30,\"m7\",114,7600],[55,15,\"mid8\",111,7700],[38,5,\"ma4\",120,8500],[45,35,\"ah3\",134,9000],[75,0,\"ah3\",151,9000],[85,0,\"eh3\",176,8700],[85,25,\"glide8\",199,8300],[65,10,\"glide8\",207,7200],[55,0,\"glide8\",202,4500]]},\"listener\":\"Sounds like “eh, my.”\"},{\"goal\":\"Try saying 'a meme'.\",\"take\":{\"heard\":\"Sounds like eh-my, with a clear rising glide at the end.\",\"aim\":\"A meme. Short unstressed uh, humming m, sustained bright ee, then lips shut.\",\"poses\":{\"schwa9\":{\"base\":\"soft6\",\"JA\":-4.5,\"LD\":2.1,\"TCX\":-0.15,\"TCY\":-1.55,\"TBX\":2.1,\"TBY\":-0.25},\"m9\":{\"base\":\"m7\",\"JA\":-3.5,\"LD\":-1,\"TCX\":0.7,\"TCY\":-1.15,\"TBX\":2.4,\"TBY\":0.1,\"VO\":0.85},\"ee9\":{\"base\":\"glide8\",\"JA\":-3.3,\"LD\":2.05,\"LP\":-0.8,\"TCX\":1.45,\"TCY\":-0.65,\"TTX\":4.15,\"TTY\":-1.55,\"TBX\":2.75,\"TBY\":0.48,\"TS1\":0.28,\"TS2\":0.25},\"em9\":{\"base\":\"ee9\",\"LD\":-0.95,\"LP\":-0.15,\"VO\":0.85,\"TCY\":-0.9}},\"steps\":[[0,25,\"schwa9\",114,6600],[60,25,\"schwa9\",124,7800],[45,0,\"m7\",118,7500],[55,35,\"m9\",121,7900],[45,0,\"m9\",135,8400],[45,15,\"ee9\",146,8900],[75,60,\"ee9\",153,8900],[105,25,\"ee9\",135,8400],[65,0,\"ee9\",121,7900],[50,40,\"em9\",114,7500],[80,35,\"m9\",105,6600],[70,0,\"m9\",98,3900]]},\"listener\":\"A low voice saying “uh-meem.”\"}],\"goal\":\"Refine 'a meme' from the playback.\"}",
+  "answer": "{\"heard\":\"A recognizable uh-meem, a little low and buzzy through the long ee.\",\"aim\":\"A lighter, quicker a followed by a clearly stressed meme with a soft final hum.\",\"poses\":{\"weak10\":{\"base\":\"schwa9\",\"JA\":-4.1,\"LD\":1.85,\"TCX\":0,\"TCY\":-1.45},\"ee10\":{\"base\":\"ee9\",\"JA\":-3.5,\"LD\":2.15,\"TCX\":1.35,\"TCY\":-0.7,\"TBY\":0.43},\"end10\":{\"base\":\"em9\",\"LD\":-0.8,\"VO\":0.92,\"TCX\":1.1,\"TCY\":-1.05}},\"steps\":[[0,15,\"weak10\",126,6000],[48,15,\"weak10\",132,7200],[38,5,\"m7\",124,7300],[48,22,\"m9\",129,7800],[35,0,\"m9\",143,8200],[40,10,\"ee10\",157,8700],[60,45,\"ee9\",165,8800],[85,20,\"ee10\",151,8400],[65,0,\"ee10\",134,7800],[45,25,\"end10\",123,7300],[65,25,\"m9\",113,6400],[65,0,\"m9\",106,3800]]}",
+  "rejected": [],
+  "take": {
+    "heard": "A recognizable uh-meem, a little low and buzzy through the long ee.",
+    "aim": "A lighter, quicker a followed by a clearly stressed meme with a soft final hum.",
+    "poses": {
+      "weak10": {
+        "base": "schwa9",
+        "JA": -4.1,
+        "LD": 1.85,
+        "TCX": 0,
+        "TCY": -1.45
+      },
+      "ee10": {
+        "base": "ee9",
+        "JA": -3.5,
+        "LD": 2.15,
+        "TCX": 1.35,
+        "TCY": -0.7,
+        "TBY": 0.43
+      },
+      "end10": {
+        "base": "em9",
+        "LD": -0.8,
+        "VO": 0.92,
+        "TCX": 1.1,
+        "TCY": -1.05
+      }
+    },
+    "steps": [
+      [
+        0,
+        15,
+        "weak10",
+        126,
+        6000
+      ],
+      [
+        48,
+        15,
+        "weak10",
+        132,
+        7200
+      ],
+      [
+        38,
+        5,
+        "m7",
+        124,
+        7300
+      ],
+      [
+        48,
+        22,
+        "m9",
+        129,
+        7800
+      ],
+      [
+        35,
+        0,
+        "m9",
+        143,
+        8200
+      ],
+      [
+        40,
+        10,
+        "ee10",
+        157,
+        8700
+      ],
+      [
+        60,
+        45,
+        "ee9",
+        165,
+        8800
+      ],
+      [
+        85,
+        20,
+        "ee10",
+        151,
+        8400
+      ],
+      [
+        65,
+        0,
+        "ee10",
+        134,
+        7800
+      ],
+      [
+        45,
+        25,
+        "end10",
+        123,
+        7300
+      ],
+      [
+        65,
+        25,
+        "m9",
+        113,
+        6400
+      ],
+      [
+        65,
+        0,
+        "m9",
+        106,
+        3800
+      ]
+    ]
+  },
+  "poses": {
+    "weak10": {
+      "HX": 1,
+      "HY": -4.65,
+      "JX": 0,
+      "JA": -4.1,
+      "LP": -0.5,
+      "LD": 1.85,
+      "VS": 0,
+      "VO": -0.1,
+      "TCX": 0,
+      "TCY": -1.45,
+      "TTX": 3.7,
+      "TTY": -2.1,
+      "TBX": 2.1,
+      "TBY": -0.25,
+      "TRX": 0,
+      "TRY": 0,
+      "TS1": 0,
+      "TS2": 0,
+      "TS3": 0,
+      "F0": 120,
+      "PR": 8000,
+      "XB": 0.01,
+      "XT": 0.02,
+      "CA": 0.05,
+      "PL": 1.22,
+      "RA": 1,
+      "DP": 0.05,
+      "PS": 0,
+      "FL": 25,
+      "AS": -10
+    },
+    "ee10": {
+      "HX": 1,
+      "HY": -4.75,
+      "JX": 0,
+      "JA": -3.5,
+      "LP": -0.8,
+      "LD": 2.15,
+      "VS": 0,
+      "VO": -0.1,
+      "TCX": 1.35,
+      "TCY": -0.7,
+      "TTX": 4.15,
+      "TTY": -1.55,
+      "TBX": 2.75,
+      "TBY": 0.43,
+      "TRX": 0,
+      "TRY": 0,
+      "TS1": 0.28,
+      "TS2": 0.25,
+      "TS3": 0,
+      "F0": 120,
+      "PR": 8000,
+      "XB": 0.01,
+      "XT": 0.02,
+      "CA": 0.05,
+      "PL": 1.22,
+      "RA": 1,
+      "DP": 0.05,
+      "PS": 0,
+      "FL": 25,
+      "AS": -10
+    },
+    "end10": {
+      "HX": 1,
+      "HY": -4.75,
+      "JX": 0,
+      "JA": -3.3,
+      "LP": -0.15,
+      "LD": -0.8,
+      "VS": 0,
+      "VO": 0.92,
+      "TCX": 1.1,
+      "TCY": -1.05,
+      "TTX": 4.15,
+      "TTY": -1.55,
+      "TBX": 2.75,
+      "TBY": 0.48,
+      "TRX": 0,
+      "TRY": 0,
+      "TS1": 0.28,
+      "TS2": 0.25,
+      "TS3": 0,
+      "F0": 120,
+      "PR": 8000,
+      "XB": 0.01,
+      "XT": 0.02,
+      "CA": 0.05,
+      "PL": 1.22,
+      "RA": 1,
+      "DP": 0.05,
+      "PS": 0,
+      "FL": 25,
+      "AS": -10
+    }
+  },
+  "samples": 39955,
+  "rate": 44100,
+  "peak": 0.10707268286887295,
+  "gain": 8.125321759850264,
+  "sha256": "3d6a8260a21cc8ff3af790414c3aaca89ba94cf12bea35f17cd757681bde0380",
+  "listener": "A low voice saying “uh-mee-mm.”"
+}
